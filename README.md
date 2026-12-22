@@ -27,12 +27,6 @@ This repository contains Python programming practical work completed as part of 
 - String Operations
 - Basic Problem Solving
 
-## Requirements
-- Python 3.x
-- Jupyter Notebook / Visual Studio Code
-- Basic knowledge of programming concepts
-- Computer or Laptop
-
 ## How to Run
 1. Install Python 3.x on your system.
 2. Open the project in Jupyter Notebook or Visual Studio Code.
@@ -44,7 +38,5 @@ Through this practical work, I gained a better understanding of Python programmi
 
 ## Author
 **Urvashi Zinzuvadiya**
-
-Darshan University
 
 **Course:** Python Programming (2501CS403)
